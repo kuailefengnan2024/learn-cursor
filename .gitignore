@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 本地缓存与大文件
+*.log
+.cache/
+dist/
+build/
+
+# 多媒体与数据集
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+data/
+datasets/
